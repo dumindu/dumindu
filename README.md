@@ -5,8 +5,11 @@ Global Technical Expertise : Over 12 years of backend experience spanning Singap
 
 Engineered mission-critical platforms for Lazada (Alibaba Group), NCS (Singapore Gov), Axclusive (Singapore), and Home24 SE (Short-term: Remote). Distributed systems and technical leadership over event-driven Go, Rust, and PHP microservices implementations with DOD, FDD and KISS architectures, RabbitMQ (or Iggy), Stripe, OAuth2, Casbin, Redis, and GraphQL.
 
-| [![Learning Rust](LearningRust.svg)](https://learning-rust.github.io/) | [![Learning Cloud Native Go](LearningCloudNativeGo.svg)](https://github.com/learning-cloud-native-go/myapp) | [![e25DX](e25DX.svg)](https://dumindu.github.io/E25DX/) |
-| -- | -- | --|
+<p align="center">
+  <a href="https://learning-rust.github.io/" title="Learning Rust"><img src="learning-rust.svg" alt="Learning Rust" width="240"></a>
+  <a href="https://github.com/learning-cloud-native-go/myapp" title="Learning Cloud Native Go"><img src="learning-cloud-native-go.svg" alt="Learning Cloud Native Go" width="240"></a>
+  <a href="https://github.com/dumindu/E25DX" title="e25DX"><img src="e25dx.svg" alt="e25DX" width="240"></a>
+</p>
 
 ## Learning Rust | 2016 - present | ~1700 GitHub ★
 
