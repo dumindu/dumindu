@@ -11,27 +11,22 @@ Engineered mission-critical platforms for Lazada (Alibaba Group), NCS (Singapore
   <a href="https://github.com/dumindu/E25DX" title="e25DX"><img src="e25dx.svg" alt="e25DX" width="240"></a>
 </p>
 
-## Learning Rust | 2016 - present | ~1700 GitHub ★
-
+1. Learning Rust | 2016 - present | ~1700 GitHub stars \
 Rust Programming Language Tutorials For Everyone. \
 https://github.com/learning-rust/learning-rust.github.io
 
-## Axum Template
 
-A future-focused Rust workspace for microservices built with Tokio, Axum, Toasty, Tower, Garde, and Utoipa. \
-https://github.com/dumindu/axum (https://github.com/dumindu/axum-auth based on it)
-
-
-## Learning Cloud Native Go Template | 2019 - present | 1100+ GitHub ★
-
+2. Learning Cloud Native Go Template | 2019 - present | 1100+ GitHub stars \
 A production-grade microservice boilerplate featuring GORM, Goose, Swag, Zerolog, Validator.v10, GitOps, Kubernetes, Kustomize, and ArgoCD. \
 https://github.com/learning-cloud-native-go/myapp
 
+3. Axum Template | Since 2026 \
+A future-focused Rust workspace for microservices built with Tokio, Axum, Toasty, Tower, Garde, and Utoipa. \
+https://github.com/dumindu/axum ([https://github.com/dumindu/axum-auth](https://github.com/dumindu/axum-auth/tree/main/crates) based on it)
 
-## e25DX | 2024 - present
-
+4. e25DX | 2024 - present \
 https://dumindu.github.io/E25DX/ \
-NPM-free, Modern And Modular Technical Documentation, Blog & Search.
+A Modern And Modular Technical Documentation, Blog & Search. No-NPM.
 
 ## Skills
 
