@@ -5,26 +5,28 @@ Global Technical Expertise : Over 12 years of backend experience spanning Singap
 
 Engineered mission-critical platforms for Lazada (Alibaba Group), NCS (Singapore Gov), Axclusive (Singapore), and Home24 SE (Short-term: Remote). Distributed systems and technical leadership over event-driven Go, Rust, and PHP microservices implementations with DOD, FDD and KISS architectures, RabbitMQ (or Iggy), Stripe, OAuth2, Casbin, Redis, and GraphQL.
 
+## Open-source projects
+
 <p align="center">
   <a href="https://learning-rust.github.io/" title="Learning Rust"><img src="learning-rust.svg" alt="Learning Rust" width="240"></a>
   <a href="https://github.com/learning-cloud-native-go/myapp" title="Learning Cloud Native Go"><img src="learning-cloud-native-go.svg" alt="Learning Cloud Native Go" width="240"></a>
   <a href="https://github.com/dumindu/E25DX" title="e25DX"><img src="e25dx.svg" alt="e25DX" width="240"></a>
 </p>
 
-1. Learning Rust | 2016 - present | ~1700 GitHub stars \
+**1. Learning Rust | 2016 - present | ~1700 GitHub stars** \
 Rust Programming Language Tutorials For Everyone. \
 https://github.com/learning-rust/learning-rust.github.io
 
 
-2. Learning Cloud Native Go Template | 2019 - present | 1100+ GitHub stars \
+**2. Learning Cloud Native Go Template | 2019 - present | 1100+ GitHub stars** \
 A production-grade microservice boilerplate featuring GORM, Goose, Swag, Zerolog, Validator.v10, GitOps, Kubernetes, Kustomize, and ArgoCD. \
 https://github.com/learning-cloud-native-go/myapp
 
-3. Axum Template | Since 2026 \
+**3. Axum Template | Since 2026** \
 A future-focused Rust workspace for microservices built with Tokio, Axum, Toasty, Tower, Garde, and Utoipa. \
 https://github.com/dumindu/axum ([https://github.com/dumindu/axum-auth](https://github.com/dumindu/axum-auth/tree/main/crates) based on it)
 
-4. e25DX | 2024 - present \
+**4. e25DX | 2024 - present** \
 https://dumindu.github.io/E25DX/ \
 A Modern And Modular Technical Documentation, Blog & Search. No-NPM.
 
